@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Revision 2 Des 2026: no logic change — entry output identical.
 """Apakah semua air sama? — one-line answer in Bahasa Indonesia.
 
 Writes a single line (127 characters) to /output/entry.txt:
